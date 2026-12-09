@@ -1,20 +1,20 @@
 {
-  "name": "py_cid",
-  "package": "py-cid",
-  "version": "1.0.0",
-  "title": "مكتبة py_cid — مكتبة cid للغة APL للغة APL",
-  "description": "مكتبة cid للغة APL. كلمات عربية للغة APL تلف حزمة cid.",
-  "entry": "py_cid_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "py-cid"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "py_cid"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-py_cid"
+ "name": "py_cid",
+ "package": "py-cid",
+ "version": "1.0.0",
+ "title": "مكتبة py_cid للغة APL",
+ "description": "مكتبة cid للغة APL. كلمات عربية للغة APL تلف حزمة cid.",
+ "entry": "py_cid_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "py-cid"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "py_cid"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-py_cid"
 }
